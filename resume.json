@@ -1,4 +1,104 @@
 {
-  "education": [],
-  "work": []
+  "education": [
+    {
+      "title": "Lincoln University",
+      "location": "Christchurch, New Zealand",
+      "period": "Jul 2024 – Nov 2025",
+      "highlights": ["Master of Tourism Management"]
+    },
+    {
+      "title": "Huaiyin Normal University",
+      "location": "Huai’an, China",
+      "period": "Jul 2014 – Jun 2018",
+      "highlights": [
+        "Bachelor of Literature in Broadcasting and Television",
+        "Bachelor of Management in Financial Accounting and Audit"
+      ]
+    }
+  ],
+  "work": [
+    {
+      "title": "Motel Manager",
+      "organization": "Alpha Motel",
+      "location": "New Zealand",
+      "period": "2025 – Present",
+      "highlights": [
+        "Coordinate daily operations, guest communication, bookings and payments.",
+        "Maintain digital records and notices in Google Workspace and respond promptly to issues as priorities change."
+      ]
+    },
+    {
+      "title": "Social Media Coordinator (Volunteer)",
+      "organization": "Nurture Trust / Pregnancy Choice Christchurch",
+      "location": "New Zealand",
+      "period": "2026 – Present",
+      "highlights": [
+        "Create Facebook and Instagram posts, short reels and behind-the-scenes videos to raise awareness of confidential support services for women.",
+        "Write warm, sensitive social media copy that respects privacy and confidentiality.",
+        "Work with the General Manager and volunteers to share updates about events, community initiatives and Flourish Op Shop."
+      ]
+    },
+    {
+      "title": "Office Clerk",
+      "organization": "Shanghai No.1 Civil Mental Health Center",
+      "location": "Shanghai, China",
+      "period": "2022 – 2024",
+      "highlights": [
+        "Managed official documents and internal communications in a confidential healthcare setting.",
+        "Maintained accurate records and supported administrative work across teams."
+      ]
+    },
+    {
+      "title": "Editorial Manager",
+      "organization": "Oriental Kid’s Art",
+      "location": "Shanghai, China",
+      "period": "2020 – 2022",
+      "highlights": [
+        "Wrote scripts, coordinated filming and edited around 10 promotional videos, 50 hours of art courses, 20 stop-motion animations and 30 videos about art.",
+        "Managed social media accounts and tailored content for parents, children and educators, growing the audience to over 3,000 followers.",
+        "Created visual stories and campaign materials to raise brand awareness, share enrolment information and engage audiences online."
+      ]
+    },
+    {
+      "title": "Media Production Specialist",
+      "organization": "Vphoto & Auchan",
+      "location": "Shanghai, China",
+      "period": "2018 – 2020",
+      "highlights": [
+        "Produced and edited onboarding videos, internal communications and multimedia content for conferences, motorsport events and brand showcases.",
+        "Created supporting visuals and adapted video style, pacing and messaging for different audiences and channels."
+      ]
+    },
+    {
+      "title": "Social Media Specialist (Internship)",
+      "organization": "BM Trip",
+      "location": "Shanghai, China",
+      "period": "2017 – 2018",
+      "highlights": [
+        "Wrote over 100 travel guides and created digital animations, adapting the story angle, tone and format for different online audiences."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Video and Multimedia Production",
+      "description": "Filming, editing, photography, audio-visual production, graphics and final content delivery for social media, websites, campaigns and events."
+    },
+    {
+      "title": "Content Planning",
+      "description": "Research, creative concepts, scriptwriting, storyboarding, shot planning, audience adaptation and brand-aligned storytelling."
+    },
+    {
+      "title": "Communications",
+      "description": "Social media management, content scheduling, stakeholder communication and internal communication."
+    },
+    {
+      "title": "Tools",
+      "description": "Adobe Premiere Pro, Photoshop, Microsoft Office, Google Workspace and WPS Office."
+    },
+    {
+      "title": "Languages",
+      "description": "English (proficient), Korean (conversational) and Chinese (native)."
+    }
+  ]
 }

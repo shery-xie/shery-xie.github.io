@@ -13,7 +13,7 @@ const pages = {
   },
   '#/resume': {
     label: 'Résumé', Page: Resume, title: 'Résumé', eyebrow: 'Shery Xie',
-    intro: 'Education and professional experience.',
+    intro: 'Education, professional experience and skills.',
   },
   '#/work': {
     label: 'Work', Page: Work, title: 'Selected work', eyebrow: 'Video Editing Portfolio',

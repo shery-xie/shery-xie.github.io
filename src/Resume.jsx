@@ -2,7 +2,8 @@ import sections from '../resume.json';
 
 const headings = {
   education: 'Education',
-  work: 'Work experience',
+  work: 'Professional Experience',
+  skills: 'Skills',
 };
 
 function Entry({ entry }) {
@@ -24,16 +25,12 @@ function Entry({ entry }) {
 
 export default function Resume() {
   return Object.entries(sections).map(([key, entries]) => {
-    const heading = headings[key] ?? key.replace(/[-_]+/g, ' ').replace(/^./, c => c.toUpperCase());
+    const heading = headings[key];
+    if (!heading || !entries.length) return null;
     return (
       <section key={key} className="resume-section">
         <h2>{heading}</h2>
         <div className="section-content">
-          {!entries.length && (
-            <p className="empty-state">
-              {key === 'work' ? 'Work experience' : key === 'education' ? 'Education details' : 'Details'} will be added here.
-            </p>
-          )}
           {entries.map((entry, i) => <Entry key={i} entry={entry} />)}
         </div>
       </section>

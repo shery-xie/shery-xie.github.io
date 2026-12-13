@@ -6,7 +6,6 @@
 每次更新网站时，open terminal. 将 `xxx` 换成本次修改的简短说明，例如 `更新虾和蛤蜊意面食谱`。
 
 ```powershell
-git status
 git add .
 git commit -m "xxx"
 git push origin HEAD:main
