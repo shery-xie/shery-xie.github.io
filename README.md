@@ -1,12 +1,17 @@
 # Shery Xie · Video Editing Portfolio
 
-GitHub Pages 地址为 https://shery-xie.github.io/。网站使用三个独立的 HTML 页面。
+GitHub Pages 地址为 https://shery-xie.github.io/。网站使用 React 和 Vite，唯一的 HTML 入口是 `index.html`。在 `src/main.jsx` 中管理导航、页眉、页脚和路由。主页、简历、作品、食谱的地址分别是 `#/`、`#/resume`、`#/work`、`#/recipes`。
 
 | 页面 | 编辑文件 | 要填写的内容 |
 | --- | --- | --- |
-| 主页 | [`index.html`](index.html) | 主页标题、剪辑简介、按钮文案和可选的剪辑合集 |
+| 主页 | [`src/Home.jsx`](src/Home.jsx) | 主页标题、剪辑简介、按钮文案和剪辑示意图 |
 | 简历 | [`resume.json`](resume.json) | 教育经历和工作经历 |
 | 作品展示 | [`work.json`](work.json) | 每件作品的标题、剪辑角色、年份、简介和可选的媒体 |
+| 家庭食谱 | [`recipes.json`](recipes.json) | 菜名、食材、步骤和可选的份量 |
+
+## 家庭食谱
+
+在 `recipes.json` 中复制一份食谱，用英文逗号分隔每道菜。修改 `title`（菜名）、`ingredients`（食材列表）和 `steps`（步骤列表）。需要注明人数时，可以添加 `servings`。页面默认展开第一道菜，点击菜名可以展开或收起食谱。
 
 ## 简历
 
@@ -46,10 +51,28 @@ GitHub Pages 地址为 https://shery-xie.github.io/。网站使用三个独立�
 }
 ```
 
-`poster`、`video` 和 `captions` 可以填写相对于仓库根目录的路径，也可以填写 HTTPS 文件地址。本地媒体文件可以放在 `media/` 下。填写 MP4 地址后，访客可以在页面内播放。字幕使用 WebVTT（`.vtt`），语言默认使用页面语言，也可以用 `captionsLanguage` 指定。YouTube 或 Vimeo 的观看页面地址填到 `link.href`。用不到的可选字段可以留空或省略。
+`poster`、`video` 和 `captions` 可以填写相对于网站根目录的路径，也可以填写 HTTPS 文件地址。本地媒体文件放在 `public/media/` 下，JSON 中的路径仍以 `media/` 开头。填写 MP4 地址后，访客可以在页面内播放。字幕使用 WebVTT（`.vtt`），语言默认使用页面语言，也可以用 `captionsLanguage` 指定。YouTube 或 Vimeo 的观看页面地址填到 `link.href`。用不到的可选字段可以留空或省略。
 
 ## 预览与发布
 
-在项目目录运行 `uv run --no-project python -m http.server 8000 --bind 127.0.0.1`，然后打开 http://localhost:8000/。简历和作品页面通过 HTTP 读取各自的 JSON。
+安装 [Node.js LTS](https://nodejs.org/en/download)（包含 npm）。如果使用 Windows，可以在 PowerShell 中运行 `winget install --id OpenJS.NodeJS.LTS --exact --source winget`。安装后完全退出并重新打开 VS Code，让新终端读取更新后的 PATH。
 
-GitHub Pages 可从仓库 `main` 分支的根目录发布。在 GitHub 仓库的 **Settings → Pages** 中选择 **Deploy from a branch**，然后选择 **main** 和 **/ (root)**。
+在项目目录运行以下命令，然后打开终端显示的本地地址。
+
+```sh
+npm install
+npm run dev
+```
+
+Vite 在构建时读取 JSON。运行 `npm run build` 生成 `dist/`，再运行 `npm run preview` 预览构建结果。
+
+如果 PowerShell 禁止运行 `npm.ps1`，可以直接使用 `npm.cmd`，无需修改执行策略。
+
+```powershell
+node --version
+npm.cmd --version
+npm.cmd install
+npm.cmd run build
+```
+
+在 GitHub 仓库的 **Settings → Pages → Source** 中选择 **GitHub Actions**。推送到 `main` 后，[`pages.yml`](.github/workflows/pages.yml) 会构建并发布 `dist/`。
