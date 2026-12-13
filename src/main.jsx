@@ -52,7 +52,7 @@ function App() {
         </div>
       </header>
       <main id="main" className={title ? 'shell interior' : undefined}>
-        {title && (
+        {title && Page !== Recipes && (
           <div className="page-heading">
             {eyebrow && <p className="eyebrow">{eyebrow}</p>}
             <h1>{title}</h1>

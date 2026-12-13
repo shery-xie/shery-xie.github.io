@@ -18,22 +18,10 @@ git push origin HEAD:main
 
 ## 预览
 
-安装 [Node.js LTS](https://nodejs.org/en/download)（包含 npm）。如果使用 Windows，可以在 PowerShell 中运行 `winget install --id OpenJS.NodeJS.LTS --exact --source winget`。安装后完全退出并重新打开 VS Code，让新终端读取更新后的 PATH。
-
-在项目目录运行以下命令，然后打开终端显示的本地地址。
-
-```sh
-npm install
-npm run dev
-```
-
-Vite 在构建时读取 JSON。运行 `npm run build` 生成 `dist/`，再运行 `npm run preview` 预览构建结果。
-
-如果 PowerShell 禁止运行 `npm.ps1`，可以直接使用 `npm.cmd`，无需修改执行策略。
+在项目目录打开 VS Code 终端，运行
 
 ```powershell
-node --version
-npm.cmd --version
-npm.cmd install
-npm.cmd run build
+npm.cmd run dev
 ```
+
+打开终端显示的地址（通常是 http://localhost:5173/）。在终端按 `Ctrl+C` 停止预览。
